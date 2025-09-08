@@ -1,3 +1,4 @@
+package calculator;
 public class Modulo implements Operation{
 
     @Override

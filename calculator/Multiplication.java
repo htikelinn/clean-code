@@ -1,3 +1,4 @@
+package calculator;
 public class Multiplication implements Operation{
 
     @Override
